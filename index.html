@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nguyễn Thùy Dương — Portfolio</title>
+    <meta name="description"
+        content="Portfolio cá nhân của Nguyễn Thùy Dương – Sinh viên Quản trị Kinh doanh Quốc tế & Chuyên viên Chăm sóc khách hàng" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="icon" type="image/png" href="./assets/mua.jpg" />
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+    <!-- ===== MOUSE GLOW ===== -->
+    <div class="mouse-glow" id="mouse-glow"></div>
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <img src="./assets/chinh.jpg" alt="Logo" class="nav-avatar" />
+            <span>Thùy Dương.</span>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="#home" class="active">Trang chủ</a>
+            <a href="#about">Giới thiệu</a>
+            <a href="#skills">Kỹ năng</a>
+            <a href="#experience">Kinh nghiệm</a>
+            <a href="#education">Học vấn</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+            <a href="#contact" class="nav-cta">Liên hệ ngay</a>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <header class="hero" id="home">
+        <div class="container" data-reveal>
+            <div class="hero-avatar-container">
+                <img src="./assets/bien.jpg" alt="Nguyễn Thùy Dương" class="hero-profile-img" />
+            </div>
+            <div class="hero-tag">
+                <i class="fas fa-bullseye"></i> Business & Customer Service
+            </div>
+            <h1>
+                Xin chào, mình là <br />
+                <span class="accent" id="typing-text"></span>
+            </h1>
+            <p class="subtitle">
+                Sinh viên <strong>Quản trị Kinh doanh Quốc tế</strong> — Đam mê giao tiếp và chăm sóc khách hàng, định
+                hướng phát triển
+                trong môi trường kinh doanh chuyên nghiệp.
+            </p>
+            <div class="hero-btns">
+                <a href="#about" class="btn btn-solid"><i class="fas fa-id-card"></i> Xem hồ sơ</a>
+                <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Trao đổi ngay</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Về mình</span>
+                <h2 class="section-title">Hồ sơ cá nhân</h2>
+            </div>
+
+            <div class="grid-3" data-reveal>
+                <div class="card">
+                    <i class="fas fa-quote-left"
+                        style="color: var(--primary); font-size: 1.5rem; margin-bottom: 1rem;"></i>
+                    <p style="font-style: italic; color: var(--text-muted);">
+                        "Mình mong muốn phát triển trong môi trường năng động, chuyên nghiệp, qua đó đóng góp vào việc
+                        nâng cao trải nghiệm khách hàng và tăng hiệu quả bán hàng."
+                    </p>
+                </div>
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem;"><i class="fas fa-info-circle"></i> Thông tin cơ bản</h3>
+                    <ul style="font-size: 0.9rem; color: var(--text-muted); line-height: 2;">
+                        <li><strong>Họ tên:</strong> Nguyễn Thùy Dương</li>
+                        <li><strong>Ngày sinh:</strong> 16/04/2005</li>
+                        <li><strong>Địa chỉ:</strong> Liên Chiểu, Đà Nẵng</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem;"><i class="fas fa-bullseye"></i> Mục tiêu</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">
+                        Định hướng phát triển trong lĩnh vực kinh doanh và chăm sóc khách hàng, mong muốn đóng góp vào
+                        việc nâng cao doanh thu cho doanh nghiệp.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="section" id="skills" style="background: var(--bg-card);">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Năng lực</span>
+                <h2 class="section-title">Kỹ năng & Chuyên môn</h2>
+            </div>
+
+            <div class="grid-3">
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Giao tiếp & Thuyết phục</h3>
+                    <p>Khả năng giao tiếp tốt, lắng nghe và thuyết phục khách hàng hiệu quả trong quá trình tư vấn.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-store"></i></div>
+                    <h3>Bán hàng & Tư vấn</h3>
+                    <p>Có kinh nghiệm tư vấn sản phẩm, giải quyết vấn đề và hỗ trợ cải thiện chất lượng dịch vụ.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-calendar-alt"></i></div>
+                    <h3>Tổ chức sự kiện</h3>
+                    <p>Lên kế hoạch, tổ chức và triển khai các chương trình sự kiện xã hội, hoạt động thiện nguyện.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-users-cog"></i></div>
+                    <h3>Làm việc nhóm</h3>
+                    <p>Phân công công việc, quản lý nhóm và phối hợp cùng các thành viên để đạt mục tiêu chung.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-chalkboard-user"></i></div>
+                    <h3>Kỹ năng Thuyết trình</h3>
+                    <p>Tự tin diễn đạt ý tưởng, thuyết trình trước đám đông một cách rõ ràng và chuyên nghiệp.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-stopwatch"></i></div>
+                    <h3>Quản lý thời gian</h3>
+                    <p>Biết cách sắp xếp lịch trình, thích nghi nhanh với môi trường làm việc và chịu được áp lực cao.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Kinh nghiệm</span>
+                <h2 class="section-title">Hành trình làm việc</h2>
+            </div>
+
+            <div class="experience-list">
+                <div class="exp-item" data-reveal>
+                    <div class="exp-date">2023 - 2024</div>
+                    <h3>Công việc bán hàng thời vụ</h3>
+                    <span class="exp-role">PG (Promotion Girl) – Đà Nẵng</span>
+                    <ul>
+                        <li>Tư vấn và giới thiệu sản phẩm trực tiếp đến khách hàng.</li>
+                        <li>Triển khai các chương trình khuyến mãi, tặng quà.</li>
+                        <li>Ghi nhận phản hồi khách hàng để cải thiện chất lượng dịch vụ.</li>
+                    </ul>
+                </div>
+                <div class="exp-item" data-reveal>
+                    <div class="exp-date">2022 - 2023</div>
+                    <h3>Dự án: Trăng ấm vùng cao</h3>
+                    <span class="exp-role">Trưởng nhóm thiện nguyện</span>
+                    <ul>
+                        <li>Lên kế hoạch và tổ chức chương trình cho trẻ em tại Làng Hy Vọng.</li>
+                        <li>Phân công công việc, quản lý nhóm, gây quỹ và triển khai hỗ trợ.</li>
+                        <li>Trao tặng hơn 500 suất quà cho trẻ em khó khăn và phân phối nguồn lực hiệu quả.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section class="section" id="education" style="background: var(--bg-card);">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Học vấn</span>
+                <h2 class="section-title">Học vấn & Chứng chỉ</h2>
+            </div>
+
+            <div class="grid-3" data-reveal>
+                <div class="card">
+                    <span class="exp-date">Sinh viên (2023 - 2027)</span>
+                    <h3>Đại học Duy Tân</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">Ngành Quản trị Kinh doanh
+                        Quốc tế</p>
+                    <ul style="font-size: 0.9rem; color: var(--text-muted);">
+                        <li>Định hướng phát triển chuyên sâu trong kinh doanh và chăm sóc khách hàng.</li>
+                        <li>Tham gia tích cực các hoạt động nhóm, thuyết trình và tổ chức sự kiện.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-award" style="color: var(--primary);"></i> Chứng chỉ & Kỹ năng</h3>
+                    <ul style="font-size: 0.9rem; color: var(--text-muted); line-height: 2;">
+                        <li><i class="fas fa-check-circle" style="color: var(--accent);"></i> Tin học văn phòng (MOS)
+                        </li>
+                        <li><i class="fas fa-check-circle" style="color: var(--accent);"></i> Tiếng Anh (TOEIC ~550)
+                        </li>
+                        <li><i class="fas fa-check-circle" style="color: var(--accent);"></i> Kỹ năng Mềm (Giao tiếp &
+                            Thuyết trình)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-users" style="color: var(--primary);"></i> Hoạt động</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">
+                        Thường xuyên tham gia các hoạt động thiện nguyện, dự án xã hội (như Trăng ấm vùng cao) nhằm phát
+                        triển kỹ năng tổ chức và nâng cao trách nhiệm cộng đồng.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Kết nối</span>
+                <h2 class="section-title">Thông tin liên hệ</h2>
+            </div>
+
+            <div class="grid-3" data-reveal>
+                <div class="card" style="text-align: center;">
+                    <i class="fas fa-phone" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h4>Số điện thoại</h4>
+                    <p>0788 649 338</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <i class="fas fa-envelope" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h4>Email</h4>
+                    <p>duonglinh0416@gmail.com</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <i class="fas fa-location-dot"
+                        style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h4>Địa chỉ</h4>
+                    <p>Liên Chiểu, Đà Nẵng</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;" data-reveal>
+                <a href="mailto:duonglinh0416@gmail.com" class="btn btn-solid">
+                    <i class="fas fa-paper-plane"></i> Gửi Email trực tiếp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Thùy Dương.</div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">
+                &copy; 2026 Nguyễn Thùy Dương. Crafted with Passion & Creativity.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script>
+        // Reveal on Scroll
+        const reveals = document.querySelectorAll('[data-reveal]');
+        const revealFn = () => {
+            reveals.forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight * 0.9) {
+                    el.classList.add('revealed');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealFn);
+        window.addEventListener('load', revealFn);
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Toggle
+        const navToggle = document.getElementById('nav-toggle');
+        const navLinksMenu = document.getElementById('nav-links');
+        navToggle.addEventListener('click', () => {
+            navLinksMenu.classList.toggle('active');
+            navToggle.querySelector('i').classList.toggle('fa-bars');
+            navToggle.querySelector('i').classList.toggle('fa-times');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinksMenu.classList.remove('active');
+                navToggle.querySelector('i').classList.add('fa-bars');
+                navToggle.querySelector('i').classList.remove('fa-times');
+            });
+        });
+
+        // Mouse Glow & Dynamic Color Effect
+        const mouseGlow = document.getElementById('mouse-glow');
+        let mouseX = 0, mouseY = 0;
+        let glowX = 0, glowY = 0;
+
+        window.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+
+            // Subtly change glow color based on mouse position
+            const hue = (e.clientX / window.innerWidth) * 40 + 200; // Range around blue
+            mouseGlow.style.background = `radial-gradient(circle, hsla(${hue}, 80%, 65%, 0.15) 0%, transparent 70%)`;
+        });
+
+        // Smooth follow animation
+        const animateGlow = () => {
+            glowX += (mouseX - glowX) * 0.1;
+            glowY += (mouseY - glowY) * 0.1;
+            mouseGlow.style.left = glowX + 'px';
+            mouseGlow.style.top = glowY + 'px';
+            requestAnimationFrame(animateGlow);
+        };
+        animateGlow();
+
+        // Particles System
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        const resize = () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        };
+        window.addEventListener('resize', resize);
+        resize();
+
+        class Particle {
+            constructor() {
+                this.init();
+            }
+            init() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2 + 1;
+                this.speedX = Math.random() * 0.5 - 0.25;
+                this.speedY = Math.random() * 0.5 - 0.25;
+                this.opacity = Math.random() * 0.5 + 0.1;
+                this.color = Math.random() > 0.5 ? `rgba(59, 130, 246, ${this.opacity})` : `rgba(234, 179, 8, ${this.opacity})`;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                // Wrap around
+                if (this.x > canvas.width) this.x = 0;
+                if (this.x < 0) this.x = canvas.width;
+                if (this.y > canvas.height) this.y = 0;
+                if (this.y < 0) this.y = canvas.height;
+
+                // Mouse interaction (slight repulsion)
+                const dx = mouseX - this.x;
+                const dy = mouseY - this.y;
+                const distance = Math.sqrt(dx * dx + dy * dy);
+                if (distance < 100) {
+                    this.x -= dx * 0.01;
+                    this.y -= dy * 0.01;
+                }
+            }
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        const initParticles = () => {
+            particles = [];
+            const count = (canvas.width * canvas.height) / 15000;
+            for (let i = 0; i < count; i++) {
+                particles.push(new Particle());
+            }
+        };
+        initParticles();
+
+        const animateParticles = () => {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animateParticles);
+        };
+        animateParticles();
+
+        // Typing Effect
+        new Typed('#typing-text', {
+            strings: ['Nguyễn Thùy Dương', 'Customer Service Specialist', 'Business Student @ DTU'],
+            typeSpeed: 50,
+            backSpeed: 30,
+            loop: true,
+            backDelay: 2000
+        });
+
+        // 3D Tilt Effect
+        VanillaTilt.init(document.querySelectorAll(".card"), {
+            max: 10,
+            speed: 800,
+            glare: true,
+            "max-glare": 0.15,
+            perspective: 1000,
+            scale: 1.02
+        });
+
+        // Active Link on Scroll
+        const sections = document.querySelectorAll('section[id], header[id]');
+        const navLinks = document.querySelectorAll('.nav-links a');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.scrollY >= sectionTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
